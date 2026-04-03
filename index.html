@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Proposal — Atlas Laundry Dubai | Web Vanguard</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #0A0A0A; color: #e0e0e0; line-height: 1.7; }
+    .accent { color: #D4956B; }
+    .bg-accent { background: #D4956B; }
+    a { color: #D4956B; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 720px; margin: 0 auto; padding: 60px 24px; }
+    
+    /* Header */
+    .header { text-align: center; padding: 80px 24px 60px; border-bottom: 1px solid #1a1a1a; }
+    .header .logo { font-size: 14px; letter-spacing: 4px; text-transform: uppercase; color: #D4956B; margin-bottom: 40px; }
+    .header h1 { font-size: clamp(28px, 5vw, 42px); font-weight: 700; color: #fff; line-height: 1.2; margin-bottom: 16px; }
+    .header .subtitle { font-size: 18px; color: #888; font-weight: 300; }
+    .header .date { font-size: 13px; color: #555; margin-top: 24px; }
+    
+    /* Sections */
+    .section { padding: 60px 0; border-bottom: 1px solid #1a1a1a; }
+    .section:last-child { border-bottom: none; }
+    .section-label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #D4956B; margin-bottom: 12px; }
+    .section h2 { font-size: 24px; font-weight: 600; color: #fff; margin-bottom: 20px; }
+    .section p { color: #999; margin-bottom: 16px; }
+    
+    /* Pain points */
+    .pain-list { list-style: none; padding: 0; }
+    .pain-list li { padding: 16px 0; border-bottom: 1px solid #151515; display: flex; align-items: flex-start; gap: 12px; }
+    .pain-list li:last-child { border-bottom: none; }
+    .pain-icon { color: #e74c3c; font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+    .pain-text { color: #bbb; font-size: 15px; }
+    .pain-text strong { color: #fff; }
+    
+    /* Highlight box */
+    .highlight { background: #151515; border-left: 3px solid #D4956B; padding: 24px; border-radius: 0 8px 8px 0; margin: 24px 0; }
+    .highlight p { color: #ccc; margin: 0; font-size: 15px; }
+    
+    /* Demo box */
+    .demo-box { background: linear-gradient(135deg, #151515, #1a1a1a); border: 1px solid #252525; border-radius: 12px; padding: 40px; text-align: center; margin: 32px 0; }
+    .demo-box h3 { color: #fff; font-size: 20px; margin-bottom: 12px; }
+    .demo-box p { color: #888; font-size: 14px; margin-bottom: 24px; }
+    .demo-link { display: inline-block; background: #D4956B; color: #0A0A0A; padding: 14px 32px; border-radius: 8px; font-weight: 600; font-size: 15px; transition: transform 0.2s; }
+    .demo-link:hover { transform: translateY(-2px); text-decoration: none; }
+    
+    /* Pricing */
+    .price-card { background: #111; border: 1px solid #222; border-radius: 12px; padding: 40px; text-align: center; margin: 32px 0; }
+    .price-card .label { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #D4956B; margin-bottom: 8px; }
+    .price-card .amount { font-size: 48px; font-weight: 700; color: #fff; }
+    .price-card .currency { font-size: 20px; color: #888; font-weight: 400; }
+    .price-card .details { color: #666; font-size: 14px; margin-top: 16px; line-height: 1.8; }
+    
+    /* Includes list */
+    .includes-list { list-style: none; padding: 0; }
+    .includes-list li { padding: 10px 0; color: #bbb; font-size: 14px; display: flex; align-items: center; gap: 10px; }
+    .includes-list li::before { content: '✓'; color: #D4956B; font-weight: 700; }
+    
+    /* CTA */
+    .cta-section { text-align: center; padding: 80px 24px; }
+    .cta-section h2 { font-size: 28px; color: #fff; margin-bottom: 12px; }
+    .cta-section p { color: #888; margin-bottom: 32px; }
+    .cta-btn { display: inline-flex; align-items: center; gap: 8px; background: #25D366; color: #fff; padding: 16px 36px; border-radius: 50px; font-weight: 600; font-size: 16px; transition: transform 0.2s; }
+    .cta-btn:hover { transform: translateY(-2px); text-decoration: none; }
+    
+    /* Footer */
+    .footer { text-align: center; padding: 40px 24px; border-top: 1px solid #1a1a1a; }
+    .footer p { color: #444; font-size: 13px; }
+    .footer a { color: #D4956B; }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      .container { padding: 40px 20px; }
+      .section { padding: 40px 0; }
+      .price-card .amount { font-size: 36px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="logo">Web Vanguard</div>
+    <h1>Your website should work <span class="accent">as hard as you do.</span></h1>
+    <p class="subtitle">A proposal for Atlas Laundry Dubai</p>
+    <p class="date">April 3, 2026</p>
+  </div>
+
+  <div class="container">
+
+    <!-- THE PROBLEM -->
+    <div class="section">
+      <p class="section-label">The Problem</p>
+      <h2>30 years of trust. A website that undermines it.</h2>
+      <p>Atlas Laundry has been serving Al Karama since 1992. That's three decades of building a reputation. But your current website is actively working against you.</p>
+      
+      <div class="highlight">
+        <p>Your website is built on a <strong style="color:#D4956B;">real estate template</strong> — it still has property filters for "Foreclosure", "Rentals", and "Sales", and a map meant for listing properties. Visitors who notice this (and they do) immediately lose confidence.</p>
+      </div>
+
+      <ul class="pain-list">
+        <li>
+          <span class="pain-icon">✕</span>
+          <span class="pain-text"><strong>Contact page returns 404</strong> — potential customers literally cannot reach you through your website.</span>
+        </li>
+        <li>
+          <span class="pain-icon">✕</span>
+          <span class="pain-text"><strong>No services or pricing listed</strong> — visitors have to call just to know what you offer or what it costs.</span>
+        </li>
+        <li>
+          <span class="pain-icon">✕</span>
+          <span class="pain-text"><strong>No photos of your business</strong> — no images of your shop, your team, or your work. It feels impersonal.</span>
+        </li>
+        <li>
+          <span class="pain-icon">✕</span>
+          <span class="pain-text"><strong>No online booking</strong> — in 2026, customers expect to schedule pickups with a tap.</span>
+        </li>
+        <li>
+          <span class="pain-icon">✕</span>
+          <span class="pain-text"><strong>Spelling errors</strong> — "serveys", "clotehs" — small mistakes that chip away at professionalism.</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- THE SOLUTION -->
+    <div class="section">
+      <p class="section-label">The Solution</p>
+      <h2>A website that reflects who you actually are.</h2>
+      <p>We've already built a working demo to show you exactly what's possible. Clean, fast, mobile-first — designed specifically for a premium laundry business in Dubai.</p>
+      
+      <ul class="includes-list">
+        <li>Clear service listings with visual icons</li>
+        <li>Transparent pricing — no guesswork</li>
+        <li>WhatsApp booking integration</li>
+        <li>Google Maps with your real location</li>
+        <li>Contact form that actually works</li>
+        <li>Mobile-responsive — perfect on any device</li>
+        <li>SEO optimized for "laundry Dubai", "dry cleaning Al Karama"</li>
+        <li>Fast loading — under 2 seconds</li>
+        <li>Professional copy — zero typos</li>
+      </ul>
+
+      <div class="demo-box">
+        <h3>See it live</h3>
+        <p>We built this demo for you. No strings attached.</p>
+        <a href="https://prestige-laundry-dubai.vercel.app" target="_blank" class="demo-link">View Demo →</a>
+      </div>
+    </div>
+
+    <!-- PRICING -->
+    <div class="section">
+      <p class="section-label">Investment</p>
+      <h2>Launch Package</h2>
+      <p>Everything you need to go from your current site to a website that actually converts visitors into customers.</p>
+      
+      <div class="price-card">
+        <p class="label">One-time Launch Fee</p>
+        <p class="amount"><span class="currency">AED </span>3,000</p>
+        <p class="details">
+          Custom design & development<br>
+          Content writing & SEO setup<br>
+          WhatsApp integration<br>
+          Contact form<br>
+          Google Maps & schema markup<br>
+          Mobile optimization<br>
+          Launch within 7 days
+        </p>
+      </div>
+
+      <p style="text-align:center; color:#666; font-size:14px;">Optional: Monthly maintenance & updates from AED 500/mo</p>
+    </div>
+
+    <!-- WHO WE ARE -->
+    <div class="section">
+      <p class="section-label">About Us</p>
+      <h2>Web Vanguard</h2>
+      <p>We're a Dubai-based web design agency that builds websites for real businesses. No templates. No generic designs. Every site is built from scratch for your specific industry and audience.</p>
+      <p>We specialize in helping established local businesses — the ones with decades of reputation but a website that doesn't match their quality.</p>
+      <p><a href="https://webvanguard.co" target="_blank">webvanguard.co</a></p>
+    </div>
+
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <h2>Ready to fix your online presence?</h2>
+    <p>Let's have a quick chat. No pressure, no commitment.</p>
+    <a href="https://wa.me/971585324519?text=Hi%2C%20I%20saw%20the%20demo%20you%20built%20for%20my%20laundry%20business.%20Let's%20talk." target="_blank" class="cta-btn">
+      💬 Chat on WhatsApp
+    </a>
+  </div>
+
+  <div class="footer">
+    <p>Prepared by <a href="https://webvanguard.co" target="_blank">Web Vanguard</a> · Dubai, UAE</p>
+  </div>
+
+</body>
+</html>
